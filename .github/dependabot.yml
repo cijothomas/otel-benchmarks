@@ -1,0 +1,28 @@
+version: 2
+updates:
+  - package-ecosystem: "nuget"
+    directory: "/harnesses/dotnet/OtelBenchmarks.Dotnet"
+    schedule:
+      interval: "daily"
+    allow:
+      - dependency-name: "System.Diagnostics.DiagnosticSource"
+    commit-message:
+      prefix: "deps(dotnet)"
+
+  - package-ecosystem: "cargo"
+    directory: "/harnesses/rust"
+    schedule:
+      interval: "daily"
+    allow:
+      - dependency-name: "opentelemetry"
+    commit-message:
+      prefix: "deps(rust)"
+
+  - package-ecosystem: "gradle"
+    directory: "/harnesses/java"
+    schedule:
+      interval: "daily"
+    allow:
+      - dependency-name: "io.opentelemetry:opentelemetry-api"
+    commit-message:
+      prefix: "deps(java)"
