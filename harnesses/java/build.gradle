@@ -7,7 +7,7 @@ repositories {
     mavenCentral()
 }
 
-def otelApiVersion = project.findProperty('otelApiVersion') ?: '1.50.0'
+def otelApiVersion = project.findProperty('otelApiVersion') ?: '1.63.0'
 
 dependencies {
     jmh "io.opentelemetry:opentelemetry-api:${otelApiVersion}"
